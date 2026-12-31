@@ -1,4 +1,4 @@
-## Hello! 👋👋👋
+## hey
 
 I am a 2nd year MSci Theoretical Physics student @ UCL.
 
